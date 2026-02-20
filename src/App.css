@@ -1,0 +1,64 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(100, 99, 231, 1);
+}
+
+.box {
+  display: flex;
+  margin-top: 170px;
+  width: 920px;
+  height: 509px;
+  background-color: rgba(255, 255, 255, 1);
+  border-radius: 23px;
+}
+
+.foto {
+  display: flex;
+  margin-top: 60px;
+  width: 472px;
+  height: 359px;
+}
+
+.fq {
+  display: flex;
+  color: rgba(30, 31, 54, 1);
+  font-size: 32px;
+  margin-top: 40px;
+}
+
+.text {
+  display: flex;
+  margin-left: -50px;
+}
+.use {
+  display: flex;
+  flex-direction: column;
+  margin-top: 100px;
+  margin-left: -60px;
+  width: 400px;
+  height: 100px;
+}
+
+.inde {
+  display: flex;
+  flex-direction: column;
+  width: 500px;
+  height: 150px;
+  gap: 17px;
+}
+
+.qu {
+  display: flex;
+  margin-top: -20px;
+}
+
+.tw {
+  display: flex;
+  margin-top: -20px;
+}
+.oo {
+  display: flex;
+  margin-top: -20px;
+}
