@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { FetchData } from "./Services/api";
 
 function App() {
-  const [data, setData] = useState([]); // ✅ აქ იყო შეცდომა
+  const [data, setData] = useState([]);
   const questions = [
     "How many team members can I invite?",
     "What is the maximum file upload size?",
